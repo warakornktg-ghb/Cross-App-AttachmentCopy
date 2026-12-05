@@ -1,0 +1,11 @@
+rm_code,rm_name,uom,rm_type,stock_on_hand,min_stock,supplier
+RM-PP-BLK-001,Black PP Sheet 0.5mm,KG,SHEET,1500,300,Demo Supplier A
+RM-PET-CLR-001,Clear PET Sheet 0.4mm,KG,SHEET,1200,250,Demo Supplier A
+RM-PS-ESD-001,ESD PS Sheet 0.5mm,KG,SHEET,900,200,Demo Supplier B
+RM-ABS-NAT-001,ABS Resin Natural,KG,RESIN,2000,500,Demo Supplier C
+RM-PP-NAT-001,PP Resin Natural,KG,RESIN,2500,500,Demo Supplier C
+RM-MB-BLK-001,Black Masterbatch,KG,ADDITIVE,150,30,Demo Supplier D
+RM-PKG-BAG-001,PE Bag 12x18 in,PCS,PACKING,20000,5000,Demo Supplier E
+RM-PKG-CTN-001,Carton Box 40x30x25 cm,PCS,PACKING,3000,500,Demo Supplier E
+RM-PKG-LBL-001,Product Label,PCS,PACKING,30000,5000,Demo Supplier F
+RM-PKG-FILM-001,Topseal Film PP,KG,PACKING,200,40,Demo Supplier D
