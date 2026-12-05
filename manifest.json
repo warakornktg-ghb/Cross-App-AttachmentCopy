@@ -1,12 +1,12 @@
 {
   "manifest_version": 1,
-  "version": 5,
+  "version": 6,
   "type": "APP",
   "name": {
     "en": "Cross-App Attachment Copy"
   },
   "description": {
-    "en": "Copy attachments (PDF, images) from a record in another app into this record's attachment field, using a Lookup or text key. Developed by Warakorn Kaenthong."
+    "en": "Copy attachments (PDF, images) from another app to this record using a Lookup or text key. Developed by Warakorn Kaenthong. https://github.com/warakornktg-ghb/Cross-App-AttachmentCopy"
   },
   "icon": "image/icon.png",
   "desktop": {
