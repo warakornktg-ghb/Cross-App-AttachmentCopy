@@ -1,0 +1,57 @@
+<div id="xfc">
+  <h2 data-t="title"></h2>
+  <p class="xfc-lead" data-t="lead"></p>
+
+  <section>
+    <h3 data-t="s1"></h3>
+    <label data-t="keyField"></label>
+    <select id="xfc-key"></select>
+    <p class="xfc-hint" data-t="keyHint"></p>
+    <div id="xfc-lookup-info" class="xfc-box" hidden></div>
+    <div id="xfc-manual" hidden>
+      <label data-t="srcApp"></label>
+      <input id="xfc-src-app" type="number" min="1">
+      <label data-t="srcKey"></label>
+      <input id="xfc-src-key" list="xfc-dl-key" autocomplete="off">
+      <datalist id="xfc-dl-key"></datalist>
+    </div>
+  </section>
+
+  <section>
+    <h3 data-t="s2"></h3>
+    <label data-t="srcFile"></label>
+    <input id="xfc-src-file" list="xfc-dl-file" autocomplete="off">
+    <datalist id="xfc-dl-file"></datalist>
+    <p id="xfc-src-note" class="xfc-hint" data-t="srcNote"></p>
+    <label data-t="destFile"></label>
+    <select id="xfc-dest"></select>
+    <label data-t="fileTypes"></label>
+    <select id="xfc-types">
+      <option value="all" data-t="typeAll"></option>
+      <option value="pdf" data-t="typePdf"></option>
+      <option value="pdfimg" data-t="typePdfImg"></option>
+    </select>
+  </section>
+
+  <section>
+    <h3 data-t="s3"></h3>
+    <label class="xfc-radio"><input type="radio" name="xfc-trigger" value="button" checked> <span data-t="trgButton"></span></label>
+    <label class="xfc-radio"><input type="radio" name="xfc-trigger" value="auto"> <span data-t="trgAuto"></span></label>
+    <div id="xfc-btn-opts">
+      <label data-t="space"></label>
+      <select id="xfc-space"></select>
+      <p id="xfc-space-note" class="xfc-hint"></p>
+      <label data-t="btnLabel"></label>
+      <input id="xfc-btn-label" type="text">
+    </div>
+    <div id="xfc-auto-note" class="xfc-box" hidden data-t="autoNote"></div>
+    <label class="xfc-radio xfc-instant"><input type="checkbox" id="xfc-instant" checked> <span data-t="instant"></span></label>
+    <p class="xfc-hint" data-t="instantHint"></p>
+  </section>
+
+  <p id="xfc-error" class="xfc-error" hidden></p>
+  <div class="xfc-actions">
+    <button id="xfc-save" type="button" class="kintoneplugin-button-dialog-ok" data-t="save"></button>
+    <button id="xfc-cancel" type="button" class="kintoneplugin-button-dialog-cancel" data-t="cancel"></button>
+  </div>
+</div>

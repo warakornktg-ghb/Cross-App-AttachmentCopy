@@ -1,0 +1,14 @@
+#xfc{max-width:640px;margin:24px auto;font-size:14px;color:#333}
+#xfc h2{margin:0 0 6px;font-size:20px}
+#xfc h3{margin:0 0 8px;font-size:15px;color:#2c6fa5}
+#xfc section{margin:18px 0;padding:14px 16px;border:1px solid #e0e0e0;border-radius:6px;background:#fafafa}
+#xfc label{display:block;margin:12px 0 4px;font-weight:bold}
+#xfc label.xfc-radio{font-weight:normal;margin:6px 0}
+#xfc input[type=text],#xfc input[type=number],#xfc select,#xfc input[list]{width:100%;box-sizing:border-box;padding:6px 8px;border:1px solid #ccc;border-radius:4px;background:#fff}
+#xfc .xfc-lead{color:#666;margin:0}
+#xfc .xfc-hint{color:#777;font-size:12px;margin:4px 0 0}
+#xfc .xfc-box{margin-top:10px;padding:8px 10px;border-left:4px solid #3498db;background:#eaf4fc;font-size:13px;line-height:1.6;white-space:pre-line}
+#xfc .xfc-error{color:#c0392b;font-weight:bold}
+#xfc .xfc-actions{margin-top:16px}
+#xfc .xfc-actions button{margin-right:8px}
+#xfc label.xfc-instant{margin-top:14px;font-weight:bold}
